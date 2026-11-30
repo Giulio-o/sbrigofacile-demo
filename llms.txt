@@ -1,0 +1,10 @@
+# SbrigoFacile — demo gratuita (italiano)
+
+> Prototipo indipendente, non ufficiale, di orientamento alle pratiche burocratiche italiane. Le risposte sono limitate a tre guide curate, non sono consigli professionali né una ricerca normativa in tempo reale.
+
+- [Home e percorsi guidati](https://giulio-o.github.io/sbrigofacile-demo/): prova gratuita, breve risposta vocale dove supportata.
+- [ISEE: dove iniziare](https://giulio-o.github.io/sbrigofacile-demo/guide/isee.html): primi passi e pagina istituzionale INPS.
+- [Delega INPS](https://giulio-o.github.io/sbrigofacile-demo/guide/delega-inps.html): orientamento sull'accesso delegato ai servizi INPS.
+- [SUAP](https://giulio-o.github.io/sbrigofacile-demo/guide/suap.html): individuazione dello sportello per le pratiche d'impresa.
+
+L'app non ha ancora API AI attive né pagamenti. Le fonti devono essere verificate con l'ente competente prima di presentare domande. Le pagine non garantiscono esiti né diritti.
