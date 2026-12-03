@@ -1,10 +1,17 @@
-# SbrigoFacile — demo gratuita (italiano)
+# SbrigoFacile — beta gratuita indipendente
 
-> Prototipo indipendente, non ufficiale, di orientamento alle pratiche burocratiche italiane. Le risposte sono limitate a tre guide curate, non sono consigli professionali né una ricerca normativa in tempo reale.
+> Guide pubbliche italiane con fonti ufficiali, orientamento non personalizzato e tre percorsi interattivi (ISEE, delega INPS, SUAP). Non è un ente pubblico, non esegue pratiche, non usa API generative e non accetta pagamenti. Le guide aggiuntive sono statiche; i requisiti futuri devono essere verificati.
 
-- [Home e percorsi guidati](https://giulio-o.github.io/sbrigofacile-demo/): prova gratuita, breve risposta vocale dove supportata.
-- [ISEE: dove iniziare](https://giulio-o.github.io/sbrigofacile-demo/guide/isee.html): primi passi e pagina istituzionale INPS.
-- [Delega INPS](https://giulio-o.github.io/sbrigofacile-demo/guide/delega-inps.html): orientamento sull'accesso delegato ai servizi INPS.
-- [SUAP](https://giulio-o.github.io/sbrigofacile-demo/guide/suap.html): individuazione dello sportello per le pratiche d'impresa.
-
-L'app non ha ancora API AI attive né pagamenti. Le fonti devono essere verificate con l'ente competente prima di presentare domande. Le pagine non garantiscono esiti né diritti.
+- [Indice delle guide](https://giulio-o.github.io/sbrigofacile-demo/guide/)
+- [Metodo e limiti](https://giulio-o.github.io/sbrigofacile-demo/metodo.html)
+- [ISEE: da dove iniziare?](https://giulio-o.github.io/sbrigofacile-demo/guide/isee.html): Portale unico, DSU e tipi di ISEE.
+- [Delega INPS: aiutare un familiare](https://giulio-o.github.io/sbrigofacile-demo/guide/delega-inps.html): Accesso delegato senza condividere credenziali.
+- [SUAP: a quale sportello rivolgersi?](https://giulio-o.github.io/sbrigofacile-demo/guide/suap.html): Orientamento per le pratiche di impresa.
+- [Documenti ISEE 2027: cosa preparare prima di gennaio](https://giulio-o.github.io/sbrigofacile-demo/guide/documenti-isee.html): Checklist per prepararsi alla DSU 2027: nucleo, redditi, conti, patrimonio e casa. Verifica delle istruzioni INPS prima della presentazione.
+- [ISEE corrente: quando può essere utile](https://giulio-o.github.io/sbrigofacile-demo/guide/isee-corrente.html): Quando reddito, lavoro o patrimonio cambiano, verifica se puoi aggiornare l'ISEE ordinario con l'ISEE corrente.
+- [Quali bonus posso richiedere? Da dove iniziare](https://giulio-o.github.io/sbrigofacile-demo/guide/bonus-famiglie.html): Orientamento ai sostegni per famiglie: assegno unico, nido, ISEE e prestazioni INPS da controllare.
+- [Cedolino pensione INPS: come consultarlo](https://giulio-o.github.io/sbrigofacile-demo/guide/cedolino-pensione.html): Come controllare l’importo della pensione, confrontare i cedolini e aiutare un familiare con una delega.
+- [Assegno di inclusione (ADI): come verificare i requisiti](https://giulio-o.github.io/sbrigofacile-demo/guide/assegno-inclusione.html): Primi passi per verificare l'ADI con INPS: requisiti familiari, economici e percorso ufficiale.
+- [Assegno unico figli: domanda, ISEE e importo](https://giulio-o.github.io/sbrigofacile-demo/guide/assegno-unico.html): Come orientarsi nella domanda di assegno unico e verificare il ruolo dell'ISEE sul portale INPS.
+- [Bonus asilo nido: domanda e documenti da preparare](https://giulio-o.github.io/sbrigofacile-demo/guide/bonus-nido.html): Primi passi per il contributo nido: controllare il servizio INPS, la domanda, l'ISEE e le prove delle spese.
+- [NASpI: come orientarsi dopo la perdita del lavoro](https://giulio-o.github.io/sbrigofacile-demo/guide/naspi.html): Come verificare il diritto alla NASpI, la domanda INPS e i termini dopo la perdita dell'impiego.
