@@ -1,2 +1,2 @@
 /* Configurazione PUBBLICA: nessuna chiave API o link di pagamento. */
-window.SBRIGO_CONFIG = { checkoutUrl: '', price: '', kitName: '', feedbackUrl: '', aiEnabled: false, edition: 'demo-gratuita-v1.2' };
+window.SBRIGO_CONFIG = { checkoutUrl: '', price: '', kitName: '', feedbackUrl: '', aiEnabled: false, edition: 'demo-gratuita-v1.4' };
